@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DB">
+  <DataContextMoniker Name="/DBDataContext" />
+  <nestedChildShapes>
+    <classShape Id="e1659a4b-7a5a-47ee-a589-31f5abbeb389" absoluteBounds="4.5, 2.25, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DBDataContext/GameResult" />
+      <nestedChildShapes>
+        <elementListCompartment Id="35887e7c-4faa-49b6-aef3-208961654879" absoluteBounds="4.515, 2.71, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
